@@ -48,19 +48,22 @@ advcreate’s Tier 2 Automation expands beyond these into multi-block industrial
 
 ## 🚂 Transportation (Base Create)
 
-Before Steam ’n Rails, Create includes:
+Base Create includes a full train system:
 
-- **Minecart contraptions**  
-- **Mounted storage**  
-- **Mounted deployers**  
-- **Portable storage interfaces**  
-- **Portable fluid interfaces**  
-- **Mechanical bearings**  
-- **Linear chassis & radial chassis**  
-- **Piston poles**  
-- **Mechanical pistons**  
+- Train Tracks  
+- Train Signals  
+- Train Stations  
+- Train Schedules  
+- Train Controls  
+- Train Carriages  
+- Bogeys  
+- Train Contraptions (player-built trains)  
+- Mounted Storage  
+- Mounted Deployers  
+- Portable Storage Interface  
+- Portable Fluid Interface  
 
-advcreate’s Transit System builds on these foundations but uses Steam ’n Rails for trains.
+advcreate uses Create’s train movement system for all trains (metro, regional, bullet), and adds new rules, requirements, and systems on top.
 
 ---
 
