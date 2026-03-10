@@ -25,16 +25,17 @@ These systems interact to form a full infrastructure simulation.
 
 # 💳 Economy Additions
 
-advcreate adds a complete economic framework centered around **four debit cards**.
-
+advcreate introduces a **tiered debit card system (T1–T5)**.  
 There are **no credit cards**.
+
+Each tier has a specific purpose and rules.
 
 ---
 
-# ⭐ Canonical advcreate Debit Cards
+# ⭐ Canonical advcreate Debit Card Tiers (T1–T5)
 
-## **advDebit**
-- Basic personal card  
+## **T1 — advDebit**
+Basic personal debit card  
 - No perks  
 - No rewards  
 - No points  
@@ -44,16 +45,16 @@ There are **no credit cards**.
 
 ---
 
-## **advDebitRewards**
-- Personal rewards card  
+## **T2 — advDebitRewards**
+Coupon‑style reward card  
 - User chooses **ONE** category  
 - That category gives **coupon‑style reward points**  
-- These points are:  
+- Points are:  
   - NOT miles  
   - NOT universal  
   - NOT convertible  
   - ONLY for that category  
-- Used for “Get ___ points for ___!” style bonuses  
+- Used for “Get ___ points for ___!” bonuses  
 - Personal account limit  
 - **Cannot run a business**  
 
@@ -64,9 +65,8 @@ Examples:
 
 ---
 
-## **advDebitBusiness**
-- **Required** for all businesses  
-- If you don’t use it, your personal card will hit its **adv$ limit**  
+## **T3 — advDebitBusiness**
+**Required** for all businesses  
 - Business account limit (MUCH higher)  
 - Lower business fees  
 - Lower taxes  
@@ -76,16 +76,40 @@ Examples:
 - No points  
 - No miles  
 
-This card is mandatory for:  
-- Shops  
-- Companies  
-- Delivery services  
-- Any business that receives payments  
+### ⭐ Critical rule  
+If you try to run a business on a personal card:  
+- Your account will hit the **adv$ limit**  
+- You will stop receiving payments  
+- Your business will break  
+
+This is intentional.
 
 ---
 
-## **advDebitPoints (T5)**
-- Highest personal tier  
+## **T4A — advDebitSKYMILES**
+Air‑travel miles card  
+- Earns **SKYMILES** from ANY purchase  
+- Stores SKYMILES  
+- 1 adv$ = 1 point  
+- 50 points = 1 SKYMILE  
+- Personal card  
+- Not for business use  
+
+---
+
+## **T4B — advDebitTRACKMILES**
+Train‑travel miles card  
+- Earns **TRACKMILES** from ANY purchase  
+- Stores TRACKMILES  
+- 1 adv$ = 1 point  
+- 50 points = 1 TRACKMILE  
+- Personal card  
+- Not for business use  
+
+---
+
+## **T5 — advDebitPoints**
+Universal points card  
 - Earns **universal points** from ANY purchase  
 - These points are:  
   - NOT miles  
@@ -93,10 +117,10 @@ This card is mandatory for:
   - NOT category‑specific  
   - NOT convertible (yet)  
 - Purpose is **TBD** (future expansion)  
-- Personal account limit  
-- **Cannot run a business**  
+- Highest personal tier  
+- Not for business use  
 
-This is your future wildcard system.
+This is the wildcard future system.
 
 ---
 
@@ -209,7 +233,13 @@ advcreate includes themed blocks for stations, airports, and factories:
 advcreate adds:
 
 - New systems (Transit, Aviation, Economy, Energy, Logistics, Automation)  
-- New debit cards (advDebit, advDebitRewards, advDebitBusiness, advDebitPoints)  
+- Full T1–T5 debit card system  
+  - T1: advDebit  
+  - T2: advDebitRewards  
+  - T3: advDebitBusiness  
+  - T4A: advDebitSKYMILES  
+  - T4B: advDebitTRACKMILES  
+  - T5: advDebitPoints  
 - New blocks (readers, controllers, displays, nodes)  
 - New rules (platform lengths, track classes, business requirements)  
 - New infrastructure (airports, stations, grids, warehouses)  
@@ -218,4 +248,3 @@ For content from other mods, see:
 - **In Base Create**  
 - **In Create: Steam ’n Rails**  
 - **In Other Addons**
-
